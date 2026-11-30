@@ -95,3 +95,17 @@ Feel free to explore the repository, suggest improvements, or share learning res
 ---
 
 **"Every expert was once a beginner. Every commit is progress."**
+
+
+## My learning progress 
+
+
+###  Day 1 - Git setup and Repository cloning 
+
+- Installled Git on Windows .
+- Installed Warp terminal .
+- Created a Github Repository .
+- Cloned the remote repository to my local machine .
+- Opened the project in VSC .
+
+
